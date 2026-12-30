@@ -12,4 +12,6 @@ AI : Zero usage  literall zero usage  just took a image and made it with referen
 
 # onshape
 
-[View the CAD model on Onshape](https://cad.onshape.com/documents/3ef5ab03486ecc6925df7b86/w/e3ab1d7e9cae3f1f8f4a1338/e/21d31eef8277568dd6b69092)
+## Links
+- [View the CAD model on Onshape](https://cad.onshape.com/documents/3ef5ab03486ecc6925df7b86/w/e3ab1d7e9cae3f1f8f4a1338/e/21d31eef8277568dd6b69092)
+- [Download the 3D printable model on Printables](https://www.printables.com/model/1988815-sinchan)
